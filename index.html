@@ -1,257 +1,200 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Blive · Semana 30/11 a 06/12</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blive · Semana 07/12 a 13/12</title>
+<meta name="claude:search" content="Dashboard semanal de tráfego pago da Blive Viagens de 07 a 13 de dezembro, com Meta Ads e Google Ads. Mostra leads, conversões, custo por resultado, funis das campanhas do Guia e do Cruzeiro e comparação com a semana anterior. Visual roxo com cards de indicadores.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
-:root{
-  --bg:#f6f4fa; --surface:#ffffff; --ink:#1e1530; --muted:#6b6280; --line:#e4dfee;
-  --brand:#5b2a9e; --brand-deep:#2e1259; --brand-soft:#ece4f8; --brand-2:#a57be0; --brand-3:#d9c7f5;
-  --on-brand:#ffffff; --on-brand-muted:#d6c6f2;
-  --meta:#5b2a9e; --google:#b892ee;
-  --ok:#157f4a; --ok-soft:#e3f5ea;
-  --warn:#b45309; --warn-soft:#fdf0e1;
-  --display:"Bricolage Grotesque", "Manrope", system-ui, sans-serif;
-  --body:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#130d1f; --surface:#1d1530; --ink:#efeaf8; --muted:#a69cbd; --line:#30264a;
-  --brand:#3d1a73; --brand-deep:#28104d; --brand-soft:#2c2048; --brand-2:#b892ee; --brand-3:#4a3570;
-  --on-brand:#ffffff; --on-brand-muted:#cbb8ee;
-  --meta:#8a5ae0; --google:#d4b8fa;
-  --ok:#6fd49c; --ok-soft:#17321f;
-  --warn:#f5b462; --warn-soft:#3a2a14;
-  color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#130d1f; --surface:#1d1530; --ink:#efeaf8; --muted:#a69cbd; --line:#30264a;
-  --brand:#3d1a73; --brand-deep:#28104d; --brand-soft:#2c2048; --brand-2:#b892ee; --brand-3:#4a3570;
-  --on-brand:#ffffff; --on-brand-muted:#cbb8ee;
-  --meta:#8a5ae0; --google:#d4b8fa;
-  --ok:#6fd49c; --ok-soft:#17321f;
-  --warn:#f5b462; --warn-soft:#3a2a14;
-  color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+:root{--bg:#f6f4fa;--surface:#fff;--ink:#1e1530;--muted:#6b6280;--line:#e4dfee;--brand:#5b2a9e;--brand-deep:#2e1259;--brand-soft:#ece4f8;--brand-2:#a57be0;--on-brand:#fff;--on-brand-muted:#d6c6f2;--meta:#5b2a9e;--google:#b892ee;--cruz:#7d4bd1;--ok:#157f4a;--ok-soft:#e3f5ea;--display:"Bricolage Grotesque","Manrope",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#130d1f;--surface:#1d1530;--ink:#efeaf8;--muted:#a69cbd;--line:#30264a;--brand:#3d1a73;--brand-deep:#28104d;--brand-soft:#2c2048;--brand-2:#b892ee;--on-brand-muted:#cbb8ee;--meta:#8a5ae0;--google:#e2cffc;--cruz:#b892ee;--ok:#6fd49c;--ok-soft:#17321f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#130d1f;--surface:#1d1530;--ink:#efeaf8;--muted:#a69cbd;--line:#30264a;--brand:#3d1a73;--brand-deep:#28104d;--brand-soft:#2c2048;--brand-2:#b892ee;--on-brand-muted:#cbb8ee;--meta:#8a5ae0;--google:#e2cffc;--cruz:#b892ee;--ok:#6fd49c;--ok-soft:#17321f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;overflow-x:clip}
 .wrap{max-width:1100px;margin:0 auto;padding-inline:16px;padding-block:20px 48px;display:grid;gap:20px}
 .num{font-variant-numeric:tabular-nums}
 h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.01em}
 .eyebrow{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
-
 .hero{position:relative;overflow:hidden;background:var(--brand);color:var(--on-brand);border-radius:22px;padding:30px clamp(20px,4vw,40px);display:grid;gap:26px}
 .hero-art{position:absolute;right:-20px;top:-10px;width:min(460px,55%);height:auto;pointer-events:none;opacity:.9}
 .hero-top{position:relative;display:grid;gap:8px;max-width:560px}
 .hero .eyebrow{color:var(--on-brand-muted)}
 .hero h1{font-size:clamp(32px,5.4vw,50px);font-weight:700;line-height:1.02}
 .period{font-size:14px;color:var(--on-brand-muted)}
-.lede{font-size:16px;color:var(--on-brand);opacity:.92;margin:4px 0 0;max-width:46ch}
+.lede{font-size:16px;opacity:.92;margin:4px 0 0;max-width:46ch}
 .kpis{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.kpi{background:var(--brand-deep);border-radius:16px;padding:16px 18px;display:grid;gap:6px;min-width:0}
+.kpi{background:var(--brand-deep);border-radius:16px;padding:16px 18px;display:grid;gap:6px}
 .kpi .ico{width:32px;height:32px;border-radius:10px;background:rgba(255,255,255,.12);display:grid;place-items:center}
-.kpi .ico svg{width:18px;height:18px;stroke:var(--on-brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kpi .ico svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .kpi .label{font-size:13px;color:var(--on-brand-muted)}
 .kpi .value{font-family:var(--display);font-size:clamp(24px,3.4vw,32px);font-weight:700;line-height:1.1}
 .kpi .sub{font-size:12.5px;color:var(--on-brand-muted)}
-
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,26px);display:grid;gap:16px;min-width:0;align-content:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,26px);display:grid;gap:16px;align-content:start}
 .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .panel-head h2{font-size:21px}
 .title-ico{display:flex;align-items:center;gap:12px}
 .badge-ico{flex:none;width:42px;height:42px;border-radius:12px;background:var(--brand-soft);display:grid;place-items:center}
 .badge-ico svg{width:22px;height:22px;stroke:var(--brand-2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .eyebrow.soft{color:var(--brand-2)}
-.pill{font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;white-space:nowrap}
-.pill.ok{background:var(--ok-soft);color:var(--ok)}
-.pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill{font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;white-space:nowrap;background:var(--ok-soft);color:var(--ok)}
 .note{font-size:14px;color:var(--muted);margin:0;max-width:62ch}
 .note strong{color:var(--ink)}
-
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.trio .cost-row{grid-template-columns:1fr auto}.trio .cost-row .cname{grid-column:1/-1}
-.trio .cost-row .cval{min-width:0}
-
-.waffle{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:280px}
-.waffle span{aspect-ratio:1;border-radius:5px;max-width:100%}
-.waffle .m{background:var(--meta)} .waffle .g{background:var(--google)}
-.wlegend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.waffle{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;max-width:300px}
+.waffle span{aspect-ratio:1;border-radius:4px}
+.waffle .m,.dot.m{background:var(--meta)}.waffle .c,.dot.c{background:var(--cruz)}.waffle .g,.dot.g{background:var(--google)}
 .dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
-.dot.meta{background:var(--meta)} .dot.google{background:var(--google)}
-
+.wlegend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.cost{display:grid;gap:12px}
+.cost-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center}
+.cost-row .cname{grid-column:1/-1;font-size:14px;font-weight:600}
+.track{height:14px;border-radius:99px;background:var(--brand-soft);overflow:hidden}
+.fill{height:100%;border-radius:99px}
+.cval{font-family:var(--display);font-weight:700;font-size:17px}
 .pace{display:grid;gap:12px}
 .pace-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:10px}
 .pace-row:last-child{border-bottom:0;padding-bottom:0}
-.pace-row span{font-size:13.5px;color:var(--muted)}
-.pace-row b{font-family:var(--display);font-size:20px}
-
-.cost{display:grid;gap:14px}
-.cost-row{display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:center}
-.cost-row .cname{font-size:14px;font-weight:600}
-.cost-row .track{height:16px;border-radius:99px;background:var(--brand-soft);overflow:hidden}
-.cost-row .fill{height:100%;border-radius:99px}
-.cost-row .fill.meta{background:var(--meta)} .cost-row .fill.google{background:var(--google)} .cost-row .fill.avg{background:var(--brand-2);opacity:.55}
-.cost-row .cval{font-family:var(--display);font-weight:700;font-size:17px;min-width:84px;text-align:right}
-
+.pace-row span{font-size:13.5px;color:var(--muted)}.pace-row b{font-family:var(--display);font-size:20px}
+.wow-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.wcell{display:grid;gap:3px;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.wcell .label{font-size:12.5px;color:var(--muted)}
+.wval{font-family:var(--display);font-weight:700;font-size:17px}.wval i{font-style:normal;color:var(--brand-2)}
+.chg{font-size:12px;font-weight:700;justify-self:start;padding:2px 8px;border-radius:99px}
+.chg.up{background:var(--ok-soft);color:var(--ok)}.chg.down{background:var(--brand-soft);color:var(--muted)}
 .month{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center}
 .funnel{display:grid;gap:8px;justify-items:center}
-.step{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--on-brand);border-radius:12px;padding:12px 18px;min-width:0}
-.step .sname{font-size:13.5px;font-weight:600;opacity:.92}
-.step .sval{font-family:var(--display);font-weight:700;font-size:20px}
-.step.s1{width:100%;background:var(--brand-deep)}
-.step.s2{width:86%;background:var(--brand)}
-.step.s3{width:70%;background:#7d4bd1}
-.step.s4{width:54%;background:var(--brand-2);color:#1e1530}
+.step{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;border-radius:12px;padding:12px 18px}
+.sname{font-size:13.5px;font-weight:600;opacity:.92}.sval{font-family:var(--display);font-weight:700;font-size:20px}
+.s1{width:100%;background:var(--brand-deep)}.s2{width:86%;background:var(--brand)}.s3{width:70%;background:#7d4bd1}.s4{width:54%;background:#a57be0;color:#1e1530!important}
 .rate{font-size:12px;font-weight:600;color:var(--muted)}
 .mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.mcell{border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
-.mcell .label{font-size:12.5px;color:var(--muted)}
-.mcell .value{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.2}
-@media (max-width:860px){.month{grid-template-columns:1fr}}
-@media (max-width:480px){.step.s2,.step.s3,.step.s4{width:100%}}
-
-.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-@media (max-width:700px){.seg{grid-template-columns:1fr 1fr}}
-
-.wows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.wow{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:12px;align-content:start;min-width:0}
-.wow-title{margin:0;font-size:13px;font-weight:700;color:var(--muted)}
-.wrow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;border-bottom:1px dashed var(--line);padding-bottom:10px}
-.wrow:last-child{border-bottom:0;padding-bottom:0}
-.wrow .label{font-size:12.5px;color:var(--muted);grid-column:1/-1}
-.wval{font-family:var(--display);font-weight:700;font-size:16px}
-.wval i{font-style:normal;color:var(--muted);font-weight:500;font-size:13px}
-.chg{font-size:12px;font-weight:700;justify-self:end;padding:2px 8px;border-radius:99px;white-space:nowrap}
-.chg.up{background:var(--ok-soft);color:var(--ok)}
-.chg.down{background:var(--warn-soft);color:var(--warn)}
-.chg.flat{background:var(--brand-soft);color:var(--muted)}
-@media (max-width:860px){.wows{grid-template-columns:1fr}}
-
+.mcell{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.mcell .label{font-size:12.5px;color:var(--muted)}.mcell .value{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.2}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--brand-soft);border-radius:12px;padding:12px 14px}
+.stat .label{font-size:12.5px;color:var(--muted)}.stat .value{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.2}
+.gfun{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:8px}
+.gstep{background:var(--brand-soft);border-radius:12px;padding:10px 12px;text-align:center}
+.gstep b{display:block;font-family:var(--display);font-size:20px;line-height:1.2}.gstep span{font-size:12px;color:var(--muted)}
+.garrow{display:grid;justify-items:center;font-size:11.5px;font-weight:700;color:var(--brand-2);line-height:1.2}
+.garrow svg{width:18px;height:18px;stroke:var(--brand-2);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.opp{background:var(--brand-soft);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,3vw,26px);display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+.opp .badge-ico{background:var(--surface);width:52px;height:52px}
+.opp h2{font-size:20px}.opp p{margin:4px 0 0;font-size:14px;color:var(--muted);max-width:62ch}.opp p strong{color:var(--ink)}
+.gauge{display:grid;justify-items:center;gap:2px}.gauge b{font-family:var(--display);font-size:34px;line-height:1}.gauge span{font-size:12px;color:var(--muted);text-align:center;max-width:16ch}
 footer{font-size:12.5px;color:var(--muted);text-align:center}
-
 @media (max-width:920px){.trio{grid-template-columns:1fr 1fr}.trio .panel:last-child{grid-column:1/-1}}
-@media (max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-art{opacity:.35}}
-@media (max-width:620px){.trio{grid-template-columns:1fr}.cost-row{grid-template-columns:1fr auto}.cost-row .cname{grid-column:1/-1}}
+@media (max-width:860px){.month{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.hero-art{opacity:.35}}
+@media (max-width:620px){.trio{grid-template-columns:1fr}.opp{grid-template-columns:1fr}.gfun{grid-template-columns:1fr}.garrow svg{transform:rotate(90deg)}.stats{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.s2,.s3,.s4{width:100%}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="hero">
-<svg class="hero-art" viewBox="0 0 460 300" aria-hidden="true">
-      <circle cx="330" cy="150" r="120" fill="#ffffff" fill-opacity=".05"/>
-      <circle cx="330" cy="150" r="80" fill="#ffffff" fill-opacity=".05"/>
-      <path d="M40 250 C 140 240, 220 120, 400 60" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2.5" stroke-dasharray="2 10" stroke-linecap="round"/>
-      <g transform="translate(400 60) rotate(-28)">
-        <path d="M-22 0 L18 0 C24 0 26 4 22 6 L-6 6 L-16 20 L-22 20 L-16 6 L-26 6 L-30 12 L-34 12 L-31 3 L-34 -6 L-30 -6 L-26 0 Z" fill="#ffffff"/>
-        <path d="M-6 0 L-16 -14 L-22 -14 L-16 0 Z" fill="#ffffff"/>
-      </g>
-      <circle cx="40" cy="250" r="6" fill="#ffffff"/>
-      <circle cx="40" cy="250" r="12" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="2"/>
-      <g fill="#ffffff">
-        <path d="M250 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill-opacity=".8"/>
-        <path d="M150 90 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill-opacity=".6"/>
-        <path d="M420 190 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill-opacity=".7"/>
-        <circle cx="330" cy="30" r="2.5" fill-opacity=".7"/>
-        <circle cx="200" cy="200" r="2" fill-opacity=".5"/>
-        <circle cx="380" cy="250" r="3" fill-opacity=".5"/>
-      </g>
+  <header class="hero">
+    <svg class="hero-art" viewBox="0 0 460 300" aria-hidden="true">
+      <circle cx="330" cy="150" r="120" fill="#fff" fill-opacity=".05"/><circle cx="330" cy="150" r="80" fill="#fff" fill-opacity=".05"/>
+      <path d="M40 250 C 140 240, 220 120, 400 60" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <g transform="translate(400 60) rotate(-28)"><path d="M-22 0 L18 0 C24 0 26 4 22 6 L-6 6 L-16 20 L-22 20 L-16 6 L-26 6 L-30 12 L-34 12 L-31 3 L-34 -6 L-30 -6 L-26 0 Z" fill="#fff"/><path d="M-6 0 L-16 -14 L-22 -14 L-16 0 Z" fill="#fff"/></g>
+      <circle cx="40" cy="250" r="6" fill="#fff"/><circle cx="40" cy="250" r="12" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+      <g fill="#fff"><path d="M250 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill-opacity=".8"/><path d="M150 90 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill-opacity=".6"/><path d="M420 190 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill-opacity=".7"/><circle cx="330" cy="30" r="2.5" fill-opacity=".7"/><circle cx="200" cy="200" r="2" fill-opacity=".5"/><circle cx="380" cy="250" r="3" fill-opacity=".5"/></g>
     </svg>
-<div class="hero-top"><div class="eyebrow">Atualização semanal de tráfego pago</div>
-<h1>Blive · Semana 30/11 a 06/12</h1>
-<div class="period">Meta Ads: 30/11 a 06/12 · comparado com 23/11 a 29/11</div>
-<p class="lede">Foram 38 leads no Meta, 9 a mais que na semana anterior, com quase o mesmo investimento. O custo médio caiu para R$ 7,23.</p></div>
-<div class="kpis">
-<div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span class="label">Leads no Meta</span><span class="value num">38</span><span class="sub">22 da Black + 16 do Guia</span></div>
-<div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="label">Custo médio por lead</span><span class="value num">R$ 7,23</span><span class="sub">era R$ 9,41 na semana anterior</span></div>
-<div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span><span class="label">Investido no Meta</span><span class="value num">R$ 274,72</span><span class="sub">Black + Guia</span></div>
-<div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></span><span class="label">Seguidores no Instagram</span><span class="value num">+13</span><span class="sub">vindos dos anúncios</span></div>
-</div>
-</header>
-<div class="trio">
-<section class="panel"><div><div class="eyebrow soft">Meta · 30/11 a 06/12</div><h2>38 leads na semana</h2></div>
-<div class="waffle" role="img" aria-label="22 leads da Black e 16 leads do Guia"><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span></div>
-<div class="wlegend"><span><i class="dot google"></i>22 Black</span><span><i class="dot meta"></i>16 Guia</span></div>
-<p class="note">Cada quadradinho é uma pessoa que deixou o contato.</p></section>
-<section class="panel"><div><div class="eyebrow soft">Por campanha</div><h2>Custo por lead</h2></div>
-<div class="cost">
-<div class="cost-row"><span class="cname">Black · semana anterior</span><div class="track"><div class="fill avg" style="width:53.7%"></div></div><span class="cval num">R$ 8,06</span></div>
-<div class="cost-row"><span class="cname">Black · esta semana</span><div class="track"><div class="fill google" style="width:41.5%"></div></div><span class="cval num">R$ 6,22</span></div>
-<div class="cost-row"><span class="cname">Guia · semana anterior</span><div class="track"><div class="fill avg" style="width:73.8%"></div></div><span class="cval num">R$ 11,07</span></div>
-<div class="cost-row"><span class="cname">Guia · esta semana</span><div class="track"><div class="fill meta" style="width:57.5%"></div></div><span class="cval num">R$ 8,62</span></div>
-</div>
-<p class="note">O lead ficou mais barato <strong>nas duas campanhas</strong>: 23% na Black e 22% no Guia.</p></section>
-<section class="panel"><div><div class="eyebrow soft">Meta · 30/11 a 06/12</div><h2>Média por dia</h2></div>
-<div class="pace"><div class="pace-row"><span>Investimento por dia</span><b class="num">R$ 39,25</b></div>
-<div class="pace-row"><span>Leads por dia</span><b class="num">5,4</b></div>
-<div class="pace-row"><span>Cliques no link por dia</span><b class="num">19,7</b></div></div></section>
-</div>
-<section class="panel">
-<div class="panel-head"><div class="title-ico"><span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></span><div><div class="eyebrow soft">Meta Ads · 30/11 a 06/12</div><h2>A jornada da campanha do Guia</h2></div></div><span class="pill ok">CPL em queda</span></div>
-<div class="month">
-<div class="funnel" role="img" aria-label="Funil: 1.776 impressões, 1.229 pessoas alcançadas, 39 cliques no link, 16 leads">
-<div class="step s1"><span class="sname">Impressões</span><span class="sval num">1.776</span></div>
-<span class="rate num">cada pessoa viu cerca de 1,4 vez</span>
-<div class="step s2"><span class="sname">Pessoas alcançadas</span><span class="sval num">1.229</span></div>
-<span class="rate num">3,2 cliques a cada 100 pessoas</span>
-<div class="step s3"><span class="sname">Cliques no link</span><span class="sval num">39</span></div>
-<span class="rate num">cerca de 4 leads a cada 10 cliques</span>
-<div class="step s4"><span class="sname">Leads</span><span class="sval num">16</span></div></div>
-<div class="mgrid">
-<div class="mcell"><div class="label">Investido</div><div class="value num">R$ 137,97</div></div>
-<div class="mcell"><div class="label">Custo por lead</div><div class="value num">R$ 8,62</div></div>
-<div class="mcell"><div class="label">CTR do link</div><div class="value num">2,20%</div></div>
-<div class="mcell"><div class="label">Custo por clique</div><div class="value num">R$ 3,54</div></div>
-<div class="mcell"><div class="label">Frequência</div><div class="value num">1,45</div></div>
-<div class="mcell"><div class="label">Novos seguidores</div><div class="value num">+8</div></div>
-</div></div>
-<p class="note">O Guia apareceu para <strong>1.229 pessoas</strong> e gerou <strong>16 leads</strong>, 3 a mais que na semana anterior. Os cliques ficaram estáveis, mas uma parte maior deles virou lead. Por isso o custo por lead caiu de R$ 11,07 para <strong>R$ 8,62</strong>.</p>
-</section>
-<section class="panel">
-<div class="panel-head"><div class="title-ico"><span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span><div><div class="eyebrow soft">Meta Ads · 30/11 a 06/12</div><h2>Campanha da Black · Cruzeiro</h2></div></div><span class="pill ok">22 leads</span></div>
-<div class="seg">
-<div class="mcell"><div class="label">Leads</div><div class="value num">22</div></div>
-<div class="mcell"><div class="label">Investido</div><div class="value num">R$ 136,75</div></div>
-<div class="mcell"><div class="label">Custo por lead</div><div class="value num">R$ 6,22</div></div>
-<div class="mcell"><div class="label">Pessoas alcançadas</div><div class="value num">3.143</div></div>
-<div class="mcell"><div class="label">Impressões</div><div class="value num">3.977</div></div>
-<div class="mcell"><div class="label">Frequência</div><div class="value num">1,27</div></div>
-<div class="mcell"><div class="label">Cliques no link</div><div class="value num">99</div></div>
-<div class="mcell"><div class="label">CTR do link</div><div class="value num">2,49%</div></div>
-</div>
-<p class="note">A campanha do Cruzeiro trouxe <strong>22 leads</strong>, 6 a mais que na semana anterior. Ela alcançou <strong>45% mais pessoas</strong> e cada lead custou <strong>R$ 6,22</strong>, o menor custo entre as duas campanhas. Cada clique saiu por R$ 1,38 e 5 pessoas passaram a seguir o perfil.</p>
-</section>
-<section class="panel">
-<div class="panel-head"><div class="title-ico"><span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M4 7h13l-3-3"/><path d="M20 17H7l3 3"/></svg></span><div><div class="eyebrow soft">30/11 a 06/12 vs 23/11 a 29/11</div><h2>Comparação com a semana anterior</h2></div></div></div>
-<div class="wows">
-<div class="wow"><p class="wow-title">Total Meta</p>
-<div class="wrow"><span class="label">Leads</span><span class="wval num">38 <i>vs 29</i></span><span class="chg up">+31%</span></div>
-<div class="wrow"><span class="label">Custo médio por lead</span><span class="wval num">R$ 7,23 <i>vs R$ 9,41</i></span><span class="chg up">23% mais barato</span></div>
-<div class="wrow"><span class="label">Investido</span><span class="wval num">R$ 274,72 <i>vs R$ 272,91</i></span><span class="chg flat">estável</span></div>
-<div class="wrow"><span class="label">Pessoas alcançadas</span><span class="wval num">4.277 <i>vs 3.425</i></span><span class="chg up">+25%</span></div>
-<div class="wrow"><span class="label">Impressões</span><span class="wval num">5.753 <i>vs 4.716</i></span><span class="chg up">+22%</span></div>
-<div class="wrow"><span class="label">Cliques no link</span><span class="wval num">138 <i>vs 110</i></span><span class="chg up">+25%</span></div>
-<div class="wrow"><span class="label">Seguidores no Instagram</span><span class="wval num">+13 <i>vs +6</i></span><span class="chg up">mais 7</span></div>
-</div>
-<div class="wow"><p class="wow-title">Black · Cruzeiro</p><div class="wrow"><span class="label">Leads</span><span class="wval num">22 <i>vs 16</i></span><span class="chg up">+38%</span></div>
-<div class="wrow"><span class="label">Custo por lead</span><span class="wval num">R$ 6,22 <i>vs R$ 8,06</i></span><span class="chg up">23% mais barato</span></div>
-<div class="wrow"><span class="label">Investido</span><span class="wval num">R$ 136,75 <i>vs R$ 128,94</i></span><span class="chg flat">+6%</span></div>
-<div class="wrow"><span class="label">Pessoas alcançadas</span><span class="wval num">3.143 <i>vs 2.165</i></span><span class="chg up">+45%</span></div>
-<div class="wrow"><span class="label">CTR do link</span><span class="wval num">2,49% <i>vs 2,43%</i></span><span class="chg flat">estável</span></div>
-<div class="wrow"><span class="label">Custo por clique</span><span class="wval num">R$ 1,38 <i>vs R$ 1,84</i></span><span class="chg up">25% mais barato</span></div>
-<div class="wrow"><span class="label">Seguidores no Instagram</span><span class="wval num">+5 <i>vs +1</i></span><span class="chg up">mais 4</span></div>
-</div>
-<div class="wow"><p class="wow-title">Guia</p><div class="wrow"><span class="label">Leads</span><span class="wval num">16 <i>vs 13</i></span><span class="chg up">+23%</span></div>
-<div class="wrow"><span class="label">Custo por lead</span><span class="wval num">R$ 8,62 <i>vs R$ 11,07</i></span><span class="chg up">22% mais barato</span></div>
-<div class="wrow"><span class="label">Investido</span><span class="wval num">R$ 137,97 <i>vs R$ 143,97</i></span><span class="chg flat">−4%</span></div>
-<div class="wrow"><span class="label">Pessoas alcançadas</span><span class="wval num">1.229 <i>vs 1.311</i></span><span class="chg down">−6%</span></div>
-<div class="wrow"><span class="label">CTR do link</span><span class="wval num">2,20% <i>vs 2,18%</i></span><span class="chg flat">estável</span></div>
-<div class="wrow"><span class="label">Custo por clique</span><span class="wval num">R$ 3,54 <i>vs R$ 3,60</i></span><span class="chg flat">estável</span></div>
-<div class="wrow"><span class="label">Seguidores no Instagram</span><span class="wval num">+8 <i>vs +5</i></span><span class="chg up">mais 3</span></div>
-</div>
-</div>
-<p class="note">Com praticamente o mesmo investimento, a Blive teve <strong>9 leads a mais</strong> e um custo médio 23% menor. As duas campanhas melhoraram. O alcance do Guia recuou 6%, com um pouco menos de verba. Mesmo assim, ele trouxe mais leads.</p>
-</section>
-<footer>Advance Digital · Atualização semanal Blive</footer>
+    <div class="hero-top">
+      <div class="eyebrow">Atualização semanal de tráfego pago</div>
+      <h1>Blive · 07 a 13 de dezembro</h1>
+      <div class="period">Meta Ads e Google Ads</div>
+      <p class="lede">67 contatos na semana, a R$ 7,07 cada. O Google aumentou as conversões e o Guia ficou mais barato.</p>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></span><span class="label">Investimento total</span><span class="value num">R$ 473,97</span><span class="sub">Meta + Google</span></div>
+      <div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span class="label">Leads e conversões</span><span class="value num">67</span><span class="sub">33 leads Meta + 34 conversões Google</span></div>
+      <div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span><span class="label">Conversões no Google</span><span class="value num">34</span><span class="sub">R$ 6,37 cada</span></div>
+      <div class="kpi"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="label">Custo por lead no Meta</span><span class="value num">R$ 7,80</span><span class="sub">Guia + Cruzeiro</span></div>
+    </div>
+  </header>
+
+  <div class="trio">
+    <section class="panel">
+      <div><div class="eyebrow soft">Volume</div><h2>67 contatos na semana</h2></div>
+      <div class="waffle" role="img" aria-label="17 leads do Guia, 16 do Cruzeiro e 34 conversões do Google"><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="m"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span><span class="g"></span></div>
+      <div class="wlegend"><span><i class="dot m"></i>17 Guia</span><span><i class="dot c"></i>16 Cruzeiro</span><span><i class="dot g"></i>34 Google</span></div>
+    </section>
+    <section class="panel">
+      <div><div class="eyebrow soft">Eficiência</div><h2>Custo por resultado</h2></div>
+      <div class="cost">
+        <div class="cost-row"><span class="cname"><i class="dot g"></i>Conversão no Google</span><div class="track"><div class="fill" style="width:72%;background:var(--google)"></div></div><span class="cval num">R$ 6,37</span></div>
+        <div class="cost-row"><span class="cname"><i class="dot m"></i>Lead do Guia</span><div class="track"><div class="fill" style="width:87%;background:var(--meta)"></div></div><span class="cval num">R$ 7,70</span></div>
+        <div class="cost-row"><span class="cname"><i class="dot c"></i>Lead do Cruzeiro</span><div class="track"><div class="fill" style="width:89%;background:var(--cruz)"></div></div><span class="cval num">R$ 7,90</span></div>
+      </div>
+    </section>
+    <section class="panel">
+      <div><div class="eyebrow soft">Ritmo</div><h2>Média por dia</h2></div>
+      <div class="pace">
+        <div class="pace-row"><span>Investimento por dia</span><b class="num">R$ 67,71</b></div>
+        <div class="pace-row"><span>Contatos por dia</span><b class="num">9,6</b></div>
+        <div class="pace-row"><span>Custo médio por contato</span><b class="num">R$ 7,07</b></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="panel">
+    <div class="panel-head"><div><div class="eyebrow soft">Semana anterior (30/11 a 06/12) x esta semana</div><h2>O que mudou</h2></div></div>
+    <div class="wow-grid">
+      <div class="wcell"><span class="label">Conversões no Google</span><span class="wval num">28 <i>→</i> 34</span><span class="chg up">+21%</span></div>
+      <div class="wcell"><span class="label">Custo por conversão no Google</span><span class="wval num">R$ 6,57 <i>→</i> R$ 6,37</span><span class="chg up">3% mais barato</span></div>
+      <div class="wcell"><span class="label">Leads do Guia</span><span class="wval num">16 <i>→</i> 17</span><span class="chg up">custo 11% menor</span></div>
+      <div class="wcell"><span class="label">Leads do Cruzeiro</span><span class="wval num">22 <i>→</i> 16</span><span class="chg down">custo de R$ 6,22 para R$ 7,90</span></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><div class="title-ico"><span class="badge-ico"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span><div><div class="eyebrow soft">Google Ads · 07 a 13/12</div><h2>Campanha de pesquisa</h2></div></div><span class="pill">+6 conversões</span></div>
+    <div class="stats">
+      <div class="stat"><div class="label">Investido</div><div class="value num">R$ 216,55</div></div>
+      <div class="stat"><div class="label">Conversões</div><div class="value num">34</div></div>
+      <div class="stat"><div class="label">Custo/conversão</div><div class="value num">R$ 6,37</div></div>
+    </div>
+    <div class="gfun" role="img" aria-label="786 impressões, 86 cliques, 34 conversões">
+      <div class="gstep"><b class="num">786</b><span>impressões</span></div>
+      <div class="garrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="num">10,9%</span></div>
+      <div class="gstep"><b class="num">86</b><span>cliques</span></div>
+      <div class="garrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="num">39,5%</span></div>
+      <div class="gstep"><b class="num">34</b><span>conversões</span></div>
+    </div>
+    <p class="note">O Google segue como o canal mais eficiente. <strong>34 conversões a R$ 6,37 cada</strong>, 6 a mais que na semana anterior. Quase 11% de quem vê o anúncio clica, e 4 em cada 10 cliques viram conversão.</p>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><div class="title-ico"><span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></span><div><div class="eyebrow soft">Meta Ads · 07 a 13/12</div><h2>Campanha do Guia</h2></div></div><span class="pill ok">Lead 11% mais barato</span></div>
+    <div class="month"><div class="funnel" role="img" aria-label="Funil: 1.942 impressões, 1.386 pessoas alcançadas, 34 cliques, 17 leads">
+        <div class="step s1"><span class="sname">Impressões</span><span class="sval num">1.942</span></div><span class="rate">cada pessoa viu cerca de 1,4 vez</span>
+        <div class="step s2"><span class="sname">Pessoas alcançadas</span><span class="sval num">1.386</span></div><span class="rate">2,5% clicaram</span>
+        <div class="step s3"><span class="sname">Cliques no link</span><span class="sval num">34</span></div><span class="rate">1 em cada 2 virou lead</span>
+        <div class="step s4"><span class="sname">Leads</span><span class="sval num">17</span></div></div><div class="mgrid"><div class="mcell"><div class="label">Investido</div><div class="value num">R$ 130,96</div></div><div class="mcell"><div class="label">Custo por lead</div><div class="value num">R$ 7,70</div></div><div class="mcell"><div class="label">CTR do link</div><div class="value num">1,75%</div></div><div class="mcell"><div class="label">Custo por clique</div><div class="value num">R$ 3,85</div></div><div class="mcell"><div class="label">Frequência</div><div class="value num">1,40</div></div><div class="mcell"><div class="label">Novos seguidores</div><div class="value num">+5</div></div></div></div>
+    <p class="note">O Guia trouxe <strong>17 leads a R$ 7,70 cada</strong>, um a mais que na semana anterior e 11% mais barato. Metade de quem clica preenche o formulário.</p></section>
+
+  <section class="panel">
+    <div class="panel-head"><div class="title-ico"><span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/><path d="M4 15l1.5-5h13L20 15"/><path d="M8 10V6h8v4"/><path d="M12 6V3"/></svg></span><div><div class="eyebrow soft">Meta Ads · 07 a 13/12</div><h2>Campanha Black · Cruzeiro</h2></div></div><span class="pill ok">16 leads</span></div>
+    <div class="month"><div class="funnel" role="img" aria-label="Funil: 4.085 impressões, 3.263 pessoas alcançadas, 79 cliques, 16 leads">
+        <div class="step s1"><span class="sname">Impressões</span><span class="sval num">4.085</span></div><span class="rate">cada pessoa viu cerca de 1,3 vez</span>
+        <div class="step s2"><span class="sname">Pessoas alcançadas</span><span class="sval num">3.263</span></div><span class="rate">2,4% clicaram</span>
+        <div class="step s3"><span class="sname">Cliques no link</span><span class="sval num">79</span></div><span class="rate">1 em cada 5 virou lead</span>
+        <div class="step s4"><span class="sname">Leads</span><span class="sval num">16</span></div></div><div class="mgrid"><div class="mcell"><div class="label">Investido</div><div class="value num">R$ 126,46</div></div><div class="mcell"><div class="label">Custo por lead</div><div class="value num">R$ 7,90</div></div><div class="mcell"><div class="label">CTR do link</div><div class="value num">1,93%</div></div><div class="mcell"><div class="label">Custo por clique</div><div class="value num">R$ 1,60</div></div><div class="mcell"><div class="label">Frequência</div><div class="value num">1,25</div></div><div class="mcell"><div class="label">Novos seguidores</div><div class="value num">+1</div></div></div></div>
+    <p class="note">A campanha do cruzeiro alcançou <strong>3.263 pessoas</strong> e trouxe <strong>16 leads a R$ 7,90 cada</strong>. Ela tem o clique mais barato da conta, R$ 1,60.</p></section>
+
+  <section class="opp">
+    <span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+    <div>
+      <div class="eyebrow soft">Oportunidade</div>
+      <h2>O Google pode aparecer mais vezes no topo</h2>
+      <p>Na semana, o anúncio deixou de aparecer no topo da busca em <strong>32% das vezes</strong> por causa da classificação do anúncio. Melhorando textos e palavras-chave, ele ganha mais espaço sem precisar de mais verba.</p>
+    </div>
+    <div class="gauge"><b class="num">32%</b><span>das chances de topo perdidas por classificação</span></div>
+  </section>
+
+  <footer>Advance Digital · Atualização semanal Blive · Dezembro 2026</footer>
 </div>
 </body>
 </html>
